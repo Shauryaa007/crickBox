@@ -30,7 +30,8 @@ export default function Home() {
                     </p>
                     <Link
                         to="/new-match"
-                        className="btn-primary px-6 py-3.5 text-base inline-flex items-center gap-2"
+                        className="px-6 py-3.5 text-base inline-flex items-center gap-2 text-white font-semibold rounded-xl shadow-lg transition-all duration-200 hover:brightness-110 active:scale-95"
+                        style={{ background: 'linear-gradient(135deg, #ef4444, #dc2626)' }}
                     >
                         <span className="text-xl">⚡</span>
                         Start New Match

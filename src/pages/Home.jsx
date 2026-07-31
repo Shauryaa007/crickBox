@@ -68,7 +68,7 @@ export default function Home() {
                     className="card hover:border-primary-500/50 transition-all group p-5"
                 >
                     <div className="text-3xl mb-2 group-hover:scale-110 transition-transform">🆕</div>
-                    <h3 className="font-bold text-white text-sm">New Match</h3>
+                    <h3 className="font-bold text-surface-900 dark:text-white text-sm">New Match</h3>
                     <p className="text-xs text-surface-400 mt-0.5">Start scoring</p>
                 </Link>
                 <Link
@@ -76,7 +76,7 @@ export default function Home() {
                     className="card hover:border-blue-500/50 transition-all group p-5"
                 >
                     <div className="text-3xl mb-2 group-hover:scale-110 transition-transform">👥</div>
-                    <h3 className="font-bold text-white text-sm">Players</h3>
+                    <h3 className="font-bold text-surface-900 dark:text-white text-sm">Players</h3>
                     <p className="text-xs text-surface-400 mt-0.5">Manage roster</p>
                 </Link>
             </div>
@@ -85,7 +85,7 @@ export default function Home() {
             {recentMatches.length > 0 && (
                 <div>
                     <div className="flex items-center justify-between mb-3">
-                        <h2 className="font-bold text-white">Recent Matches</h2>
+                        <h2 className="font-bold text-surface-900 dark:text-white">Recent Matches</h2>
                         <Link to="/history" className="text-xs text-primary-400 hover:text-primary-300">
                             View All →
                         </Link>
@@ -95,7 +95,7 @@ export default function Home() {
                             <div key={match.id} className="card">
                                 <div className="flex items-center justify-between">
                                     <div>
-                                        <span className="font-semibold text-white text-sm">
+                                        <span className="font-semibold text-surface-900 dark:text-white text-sm">
                                             {match.teamA?.name || 'Team A'} vs {match.teamB?.name || 'Team B'}
                                         </span>
                                         <div className="text-xs text-surface-400 mt-0.5">
@@ -119,7 +119,7 @@ export default function Home() {
             {matches.length === 0 && (
                 <div className="text-center py-12">
                     <div className="text-5xl mb-3">🏟️</div>
-                    <h3 className="text-lg font-bold text-surface-300 mb-1">No matches yet</h3>
+                    <h3 className="text-lg font-bold text-surface-500 dark:text-surface-300 mb-1">No matches yet</h3>
                     <p className="text-sm text-surface-500 mb-4">
                         Add players and start your first match!
                     </p>
